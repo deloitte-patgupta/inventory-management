@@ -1,0 +1,171 @@
+[
+  {
+    "name": "Dashboard",
+    "url": "http://localhost:3000/",
+    "status": "OK",
+    "httpStatus": 200,
+    "screenshotPath": "C:\\Users\\patgupta\\Desktop\\Claude\\Claude Anthropic Training\\inventory-management-main\\tests\\playwright\\screenshots\\dashboard.png",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load tasks: AxiosError"
+    ],
+    "pageErrors": [],
+    "hasLoadingError": false,
+    "cardCount": 22,
+    "navLinks": [
+      "Overview",
+      "Inventory",
+      "Orders",
+      "Restocking",
+      "Demand",
+      "Finance",
+      "Reports"
+    ],
+    "snippetOfContent": "FI FactoryIQ Inventory Suite OPERATIONS Overview Inventory Orders Restocking ANALYTICS Demand Finance Reports English JD John Doe Time Period All Months January February March April May June July August September October November December Location All San Francisco London Tokyo Category All Circuit"
+  },
+  {
+    "name": "Inventory",
+    "url": "http://localhost:3000/inventory",
+    "status": "OK",
+    "httpStatus": 200,
+    "screenshotPath": "C:\\Users\\patgupta\\Desktop\\Claude\\Claude Anthropic Training\\inventory-management-main\\tests\\playwright\\screenshots\\inventory.png",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load tasks: AxiosError"
+    ],
+    "pageErrors": [],
+    "hasLoadingError": false,
+    "cardCount": 34,
+    "navLinks": [
+      "Overview",
+      "Inventory",
+      "Orders",
+      "Restocking",
+      "Demand",
+      "Finance",
+      "Reports"
+    ],
+    "snippetOfContent": "FI FactoryIQ Inventory Suite OPERATIONS Overview Inventory Orders Restocking ANALYTICS Demand Finance Reports English JD John Doe Time Period All Months January February March April May June July August September October November December Location All San Francisco London Tokyo Category All Circuit"
+  },
+  {
+    "name": "Orders",
+    "url": "http://localhost:3000/orders",
+    "status": "OK",
+    "httpStatus": 200,
+    "screenshotPath": "C:\\Users\\patgupta\\Desktop\\Claude\\Claude Anthropic Training\\inventory-management-main\\tests\\playwright\\screenshots\\orders.png",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load tasks: AxiosError"
+    ],
+    "pageErrors": [],
+    "hasLoadingError": false,
+    "cardCount": 255,
+    "navLinks": [
+      "Overview",
+      "Inventory",
+      "Orders",
+      "Restocking",
+      "Demand",
+      "Finance",
+      "Reports"
+    ],
+    "snippetOfContent": "FI FactoryIQ Inventory Suite OPERATIONS Overview Inventory Orders Restocking ANALYTICS Demand Finance Reports English JD John Doe Time Period All Months January February March April May June July August September October November December Location All San Francisco London Tokyo Category All Circuit"
+  },
+  {
+    "name": "Demand",
+    "url": "http://localhost:3000/demand",
+    "status": "OK",
+    "httpStatus": 200,
+    "screenshotPath": "C:\\Users\\patgupta\\Desktop\\Claude\\Claude Anthropic Training\\inventory-management-main\\tests\\playwright\\screenshots\\demand.png",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load tasks: AxiosError"
+    ],
+    "pageErrors": [],
+    "hasLoadingError": false,
+    "cardCount": 11,
+    "navLinks": [
+      "Overview",
+      "Inventory",
+      "Orders",
+      "Restocking",
+      "Demand",
+      "Finance",
+      "Reports"
+    ],
+    "snippetOfContent": "FI FactoryIQ Inventory Suite OPERATIONS Overview Inventory Orders Restocking ANALYTICS Demand Finance Reports English JD John Doe Time Period All Months January February March April May June July August September October November December Location All San Francisco London Tokyo Category All Circuit"
+  },
+  {
+    "name": "Spending",
+    "url": "http://localhost:3000/spending",
+    "status": "OK",
+    "httpStatus": 200,
+    "screenshotPath": "C:\\Users\\patgupta\\Desktop\\Claude\\Claude Anthropic Training\\inventory-management-main\\tests\\playwright\\screenshots\\spending.png",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load tasks: AxiosError"
+    ],
+    "pageErrors": [],
+    "hasLoadingError": false,
+    "cardCount": 61,
+    "navLinks": [
+      "Overview",
+      "Inventory",
+      "Orders",
+      "Restocking",
+      "Demand",
+      "Finance",
+      "Reports"
+    ],
+    "snippetOfContent": "FI FactoryIQ Inventory Suite OPERATIONS Overview Inventory Orders Restocking ANALYTICS Demand Finance Reports English JD John Doe Time Period All Months January February March April May June July August September October November December Location All San Francisco London Tokyo Category All Circuit"
+  },
+  {
+    "name": "Reports",
+    "url": "http://localhost:3000/reports",
+    "status": "OK",
+    "httpStatus": 200,
+    "screenshotPath": "C:\\Users\\patgupta\\Desktop\\Claude\\Claude Anthropic Training\\inventory-management-main\\tests\\playwright\\screenshots\\reports.png",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load tasks: AxiosError"
+    ],
+    "pageErrors": [],
+    "hasLoadingError": false,
+    "cardCount": 21,
+    "navLinks": [
+      "Overview",
+      "Inventory",
+      "Orders",
+      "Restocking",
+      "Demand",
+      "Finance",
+      "Reports"
+    ],
+    "snippetOfContent": "FI FactoryIQ Inventory Suite OPERATIONS Overview Inventory Orders Restocking ANALYTICS Demand Finance Reports English JD John Doe Time Period All Months January February March April May June July August September October November December Location All San Francisco London Tokyo Category All Circuit"
+  },
+  {
+    "name": "Restocking",
+    "url": "http://localhost:3000/restocking",
+    "status": "OK",
+    "httpStatus": 200,
+    "screenshotPath": "C:\\Users\\patgupta\\Desktop\\Claude\\Claude Anthropic Training\\inventory-management-main\\tests\\playwright\\screenshots\\restocking.png",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Failed to load tasks: AxiosError"
+    ],
+    "pageErrors": [],
+    "hasLoadingError": false,
+    "cardCount": 5,
+    "navLinks": [
+      "Overview",
+      "Inventory",
+      "Orders",
+      "Restocking",
+      "Demand",
+      "Finance",
+      "Reports"
+    ],
+    "snippetOfContent": "FI FactoryIQ Inventory Suite OPERATIONS Overview Inventory Orders Restocking ANALYTICS Demand Finance Reports English JD John Doe Time Period All Months January February March April May June July August September October November December Location All San Francisco London Tokyo Category All Circuit"
+  }
+]
